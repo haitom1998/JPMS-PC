@@ -1,0 +1,24 @@
+.user-card { display: flex; align-items: center; padding: 30rpx; }
+.user-avatar { width: 102rpx; height: 102rpx; border-radius: 30rpx; background: #eaf2ff; margin-right: 24rpx; }
+.user-main { flex: 1; }
+.user-name { font-size: 36rpx; font-weight: 750; }
+.role { display: inline-block; margin-top: 10rpx; padding: 4rpx 12rpx; border-radius: 8rpx; color: #1769e8; background: #eaf2ff; font-size: 21rpx; }
+.phone { font-size: 23rpx; margin-top: 10rpx; }
+.institution-card { display: flex; align-items: center; margin-top: 22rpx; padding: 24rpx; }
+.institution-logo { width: 72rpx; height: 72rpx; border-radius: 20rpx; background: #eaf2ff; color: #1769e8; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-right: 18rpx; }
+.institution-main { flex: 1; }
+.institution-name { font-weight: 700; margin-bottom: 8rpx; }
+.institution-main .muted { font-size: 22rpx; }
+.switch-tag { font-size: 21rpx; color: #138666; background: #e6f8f2; padding: 7rpx 12rpx; border-radius: 8rpx; }
+.menu-card { margin-top: 22rpx; overflow: hidden; }
+.menu-row { width: 100%; min-height: 110rpx; padding: 20rpx 24rpx; text-align: left; border-bottom: 1rpx solid #edf0f5; }
+.menu-row:last-child { border-bottom: 0; }
+.menu-main { flex: 1; }
+.menu-label { font-weight: 650; }
+.menu-desc { font-size: 22rpx; margin-top: 8rpx; }
+.badge { min-width: 34rpx; height: 34rpx; padding: 0 8rpx; border-radius: 17rpx; background: #f04444; color: #fff; font-size: 20rpx; display: flex; align-items: center; justify-content: center; margin-right: 14rpx; }
+.reset-button { margin-top: 28rpx; height: 82rpx; border-radius: 16rpx; background: #fff; border: 1rpx solid #e3e8f0; color: #657084; display: flex; align-items: center; justify-content: center; }
+.version { text-align: center; color: #a0a8b5; font-size: 21rpx; margin-top: 24rpx; }
+
+.menu-icon { width: 88rpx; height: 88rpx; flex-shrink: 0; margin-right: 12rpx; }
+.menu-main { min-width: 0; }

@@ -1,0 +1,1 @@
+{"name":"xiaoketong-pc-http","private":true,"type":"commonjs","scripts":{"test":"node --test *.checks.cjs"}}

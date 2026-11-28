@@ -1,0 +1,67 @@
+/* 2026-11 小程序视觉同步：仅覆盖视觉令牌，不改变 PC 页面结构与信息布局。 */
+:root{
+  --primary:#1769e8;
+  --primary-soft:#eaf2ff;
+  --surface:#fff;
+  --canvas:#f5f6f7;
+  --text:#111925;
+  --muted:#7e889b;
+  --border:#e3e8f0;
+  --sidebar:#fff;
+  --shadow:none;
+}
+
+body{background:var(--canvas);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+.card{border-color:transparent;box-shadow:none}
+.button.primary{border-color:#1769e8;background:#1769e8;box-shadow:none}.button.secondary{border-color:#e3e8f0;color:#526077}
+.text-button,.date-chip{color:#1769e8}
+.violet,.blue{background:#eaf2ff!important;color:#1769e8!important}.mint{background:#e6f8f2!important;color:#138666!important}.orange{background:#fff5df!important;color:#d57b00!important}
+
+/* PC 侧栏、顶部栏保持原尺寸与排布，只同步色彩、图标和表面质感。 */
+.sidebar{background:#fff;color:#111925;border-right:1px solid #edf0f5}
+.brand-mark{overflow:hidden;background:transparent;box-shadow:none}.brand-mark img{width:100%;height:100%;object-fit:cover}
+.brand-copy strong{color:#111925}.brand-copy small{color:#8b95a7}
+.organization-switcher{border-color:transparent;background:#f5f6f7}.organization-switcher strong{color:#111925}.organization-switcher span{color:#7e889b}.organization-switcher>svg{color:#9aa3b2}
+.org-avatar{overflow:hidden;border-radius:50%;background:#eaf2ff}.org-avatar img{width:100%;height:100%;object-fit:cover}
+.main-nav a,.collapse-button{color:#7e889b}.main-nav a:hover,.collapse-button:hover{background:#f5f6f7;color:#111925}.main-nav a.router-link-active{color:#1769e8;background:#eaf2ff;box-shadow:none}
+.help-card{background:#f5f6f7}.help-icon{background:#eaf2ff;color:#1769e8}.help-card strong{color:#111925}.help-card span{color:#7e889b}.mobile-close{color:#111925}
+.topbar{background:rgba(255,255,255,.94);border-bottom-color:#edf0f5}.topbar h1{color:#111925}.global-search{background:#f5f6f7}.global-search:focus-within{border-color:#aac9fb}.icon-button{border-color:#e3e8f0}.user-avatar{overflow:hidden;border-radius:50%;background:#eaf2ff}.user-avatar img{width:100%;height:100%;object-fit:cover}
+
+/* 首页沿用原有欢迎区、四指标卡、双栏工作台与右侧课表布局。 */
+.metric-card,.action-panel,.today-panel{background:#fff}
+.metric-card{position:relative;text-align:left;color:inherit;text-decoration:none;transition:border-color .18s ease}
+.metric-card:hover{border-color:#cfe0fa}
+.metric-card:hover .metric-main span{color:var(--primary)}
+.metric-main strong{font-weight:600}
+.metric-main span{font-size:14px;font-weight:400}
+.metric-card .action-arrow{top:50%;right:24px;transform:translateY(-50%)}
+.metric-card:hover .action-arrow,.metric-card:focus-visible .action-arrow{opacity:1;transform:translate(2px,-50%)}
+.metric-card:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.metric-soft-icon{overflow:visible;background:transparent!important}.metric-soft-icon img{width:46px;height:46px;object-fit:contain}
+.action-grid{border-color:#edf0f5}.action-item{border-color:#edf0f5}.action-item:hover{background:#f7faff}.action-arrow{color:#9fb9df}
+.action-icon-image{object-fit:contain;background:transparent!important}
+.lesson-meta button{color:#1769e8;background:#eaf2ff}.full-button{border-color:#aac9fb;background:#f7faff;color:#1769e8}
+
+/* 表单、筛选、表格与状态同步小程序的轻边框视觉。 */
+input,select,textarea{color:#111925}
+.field-search,.table-toolbar select,.schedule-filter select,.form-grid input,.form-grid select,.form-grid textarea{border-color:#e3e8f0}
+.field-search:focus-within{border-color:#aac9fb}
+.table-card{border-color:transparent}.table-toolbar,th,td{border-color:#edf0f5}th{background:#f8f9fa;color:#7e889b}tbody tr:hover{background:#f7faff}
+.student-avatar{background:#e8f2ff;color:#1769e8}.student-avatar.female{background:#fff0f3;color:#e66b87}
+.status.在读,.status.已完成{background:#e6f8f2;color:#138666}.status.待上课{background:#eaf2ff;color:#1769e8}.status.待点名{background:#fff5df;color:#d57b00}
+.progress i{background:#1769e8}.scope-notice{border-color:#cfe0fa;background:#f7faff;color:#526b91}
+.calendar-panel,.lesson-board,.schedule-summary,.analytics-card,.chart-card,.class-ranking,.teacher-table{border-color:transparent}
+.week-days button.active,.schedule-view-switch button.active{color:#1769e8}.week-days button.active strong{background:#1769e8}.attendance-button{background:#1769e8}
+.analytics-card>div svg,.analytics-card p b,.rank-row b,.positive{color:#1769e8}.bar-chart .income,.chart-legend i.income{background:#1769e8}.bar-chart .consume,.chart-legend i.consume{background:#8ab8ff}
+.month-nav button{border-color:#e3e8f0}.schedule-card{border-color:#edf0f5}
+
+/* 个人中心保留原来的两栏布局与行高，只更新头像和配色。 */
+.profile-avatar{overflow:hidden;background:#eaf2ff;color:#1769e8}.profile-avatar img{width:100%;height:100%;object-fit:cover}
+.profile-menu-icon{background:#eaf2ff;color:#1769e8}.profile-menu>button,.system-card>button{border-color:#edf0f5}
+
+.login-brand-panel{background:linear-gradient(150deg,#0f55be,#1769e8 55%,#4d9bff)}.login-brand span,.login-mobile-brand span{background:#fff;color:#1769e8}.login-tabs button.active{color:#1769e8;border-color:#1769e8}.login-submit{display:flex;align-items:center;justify-content:center;gap:7px;background:#1769e8}
+@media(max-width:900px){.sidebar{color:#111925}.mobile-close{color:#111925}}
+
+/* Shared state illustrations, consistent with the mini program. */
+.state-illustration{display:block;width:160px;height:160px;max-width:100%;object-fit:contain;margin:0 auto 12px;}
+.no-lessons>.state-illustration{width:180px;height:180px;}

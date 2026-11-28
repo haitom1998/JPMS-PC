@@ -1,0 +1,54 @@
+{
+  "release": "aae242dad4b758eb",
+  "assets": [
+    {
+      "client": "miniprogram",
+      "localPath": "/images/avatars/sloth-blue.jpg",
+      "key": "static/aae242dad4b758eb/miniprogram/images/avatars/sloth-blue.jpg",
+      "bytes": 19631,
+      "sha256": "d35680a36a61dbcb9fc7db0dffd9e3b65987783b704f5a4781ae1aa6189cfbe8"
+    },
+    {
+      "client": "miniprogram",
+      "localPath": "/images/avatars/sloth-green.jpg",
+      "key": "static/aae242dad4b758eb/miniprogram/images/avatars/sloth-green.jpg",
+      "bytes": 18962,
+      "sha256": "7d7a75a0857fc2465b166968ade0d751d9c0126bc7720dc7d8ba76808b3d4410"
+    },
+    {
+      "client": "miniprogram",
+      "localPath": "/images/avatars/sloth-mint.jpg",
+      "key": "static/aae242dad4b758eb/miniprogram/images/avatars/sloth-mint.jpg",
+      "bytes": 20514,
+      "sha256": "b60ad7798995c8c1805ca4aff28bb0d7e88808c0153e4dac1fe3d7e746596ca7"
+    },
+    {
+      "client": "miniprogram",
+      "localPath": "/images/avatars/sloth-orange.jpg",
+      "key": "static/aae242dad4b758eb/miniprogram/images/avatars/sloth-orange.jpg",
+      "bytes": 19307,
+      "sha256": "8c6a98bdc61e3723b80d317a7d34791cb21b4d8824b3fbf8e937d2fce787f0c6"
+    },
+    {
+      "client": "miniprogram",
+      "localPath": "/images/avatars/sloth-pink.jpg",
+      "key": "static/aae242dad4b758eb/miniprogram/images/avatars/sloth-pink.jpg",
+      "bytes": 17975,
+      "sha256": "368f6ff41ed5e8f83486aff95a730a34d40810abdc13e13c14779c6aa00a868e"
+    },
+    {
+      "client": "miniprogram",
+      "localPath": "/images/avatars/sloth-purple.jpg",
+      "key": "static/aae242dad4b758eb/miniprogram/images/avatars/sloth-purple.jpg",
+      "bytes": 18609,
+      "sha256": "af6d0b4e6ff241c414f904e947986afd97520a9c176b0beaa1a62cf6b57cb7f1"
+    },
+    {
+      "client": "miniprogram",
+      "localPath": "/images/avatars/sloth-yellow.jpg",
+      "key": "static/aae242dad4b758eb/miniprogram/images/avatars/sloth-yellow.jpg",
+      "bytes": 19049,
+      "sha256": "1fc78c94efa055124d9629583ed1ece709dadf6294b5ab292749c6c7f15668cf"
+    }
+  ]
+}

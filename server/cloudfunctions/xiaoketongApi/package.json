@@ -1,0 +1,14 @@
+{
+  "name": "xiaoketong-api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js && node test-normalized.js"
+  },
+  "dependencies": {
+    "mysql2": "3.24.5",
+    "xlsx": "0.18.5",
+    "wx-server-sdk": "4.0.2"
+  }
+}

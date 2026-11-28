@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="0 0 320 280" fill="none" role="img" aria-labelledby="title">
+  <title id="title">教枢图形标</title>
+  <defs><linearGradient id="textureFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.03"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/></linearGradient></defs>
+  <g fill="url(#textureFade)">
+    <path d="M100 0H218Q232 0 232 14V27C232 60 212 80 182 80H120Q100 80 100 100V184Q100 198 86 198H14Q0 198 0 184V100C0 45 45 0 100 0Z"/>
+    <path d="M220 280H102Q88 280 88 266V253C88 220 108 200 138 200H200Q220 200 220 180V96Q220 82 234 82H306Q320 82 320 96V180C320 235 275 280 220 280Z"/>
+  </g>
+</svg>

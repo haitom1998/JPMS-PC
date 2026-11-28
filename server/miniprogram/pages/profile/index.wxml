@@ -1,0 +1,24 @@
+<view class="page profile-page">
+  <view class="surface user-card" bindtap="openStaff">
+    <image class="user-avatar" src="{{user.avatar}}" mode="aspectFill" />
+    <view class="user-main"><view class="user-name">{{user.name}}</view><view class="role">{{user.role}}</view><view class="muted phone">{{user.phone}}</view></view>
+    <image class="chevron-image" src="/images/arrow.svg" mode="aspectFit" />
+  </view>
+
+  <view class="surface institution-card">
+    <view class="institution-logo">小</view>
+    <view class="institution-main"><view class="institution-name">{{institution.name}}</view><view class="muted">{{institution.slogan}}</view></view>
+    <view class="switch-tag">当前机构</view>
+  </view>
+
+  <view class="surface menu-card">
+    <button class="menu-row row" wx:for="{{menus}}" wx:key="label" data-label="{{item.label}}" bindtap="openMenu">
+      <image class="menu-icon" src="{{item.icon}}" mode="aspectFit" />
+      <view class="menu-main"><view class="menu-label">{{item.label}}</view><view class="muted menu-desc">{{item.desc}}</view></view>
+      <view class="badge" wx:if="{{item.badge}}">{{item.badge}}</view><image class="chevron-image" src="/images/arrow.svg" mode="aspectFit" />
+    </button>
+  </view>
+
+  <button class="reset-button" bindtap="resetDemo">重置体验数据</button>
+  <view class="version">小课通体验版 · v1.0</view>
+</view>
